@@ -490,7 +490,7 @@ window.portfolioData = {
         ]
     },
     links: {
-        github: "https://github.com/andreyas-dev",
+        github: "https://github.com/andreyas-dev/Beam_Stabilization_Using_PID_System",
         demo: "https://drive.google.com/file/d/1mnd-A9DBWW1y1y4gcqiUpeN2SLVv3h_0/view?usp=sharing",
         docs: "https://drive.google.com/file/d/1413y5yV5KS8BdyyHJ7VliJW8wuYkJ-oD/view?usp=sharing"
     }
