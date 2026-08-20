@@ -1,7 +1,7 @@
 // js/portfolioData.js - Central configuration for all portfolio data
 
 /**
- * Utility functions for formatting external media and document links
+ * .Utility functions for formatting external media and document links
  */
 const PortfolioMediaHelper = {
     /**
