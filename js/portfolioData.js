@@ -382,61 +382,8 @@ window.portfolioData = {
                 docs: "https://drive.google.com/file/d/1Ep2h8FP8KNRRB7ML_DTaFVl3vILM1rPe/view?usp=sharing"
             }
         },
-       {
+        {
     id: "proj-2",
-    visible: true,
-    featured: true,
-    title: "Industrial Energy Analytics & Monitoring Dashboard",
-    category: "Industrial Data Science & Analytics",
-    shortDescription: "An interactive web dashboard for real-time monitoring and analytics of industrial steel plant energy consumption.",
-    description: "An end-to-end industrial data analytics system designed to process, clean, and visualize complex power and operational metrics from steel manufacturing facilities to optimize energy efficiency and prevent power factor penalties.",
-    problemStatement: "Heavy manufacturing plants generate massive amounts of power operational data but lack accessible, real-time visual tools to detect inefficient energy usage, low power factors, and peak load surges.",
-    engineeringApproach: "Developed an automated data ingestion and cleaning pipeline in Python (Pandas/NumPy) paired with an interactive dashboard UI to render real-time telemetry, power consumption trends, and load profiles.",
-    software: "Built using Python, Pandas for data preprocessing, scikit-learn for regression/classification/clustering models, and Streamlit for dynamic analytics visualization and deployment.",
-    components: ["Steel Plant Dataset (35,040 readings)", "Python 3.x", "Pandas Dataframe Engine", "scikit-learn ML Models", "Interactive Dashboard UI"],
-    tools: ["Python", "Pandas", "NumPy", "Matplotlib", "Seaborn", "scikit-learn", "Streamlit", "Data Analytics"],
-    challenges: "Cleaning raw industrial time-series datasets containing missing sensor readings, high-frequency noise, and aligning multi-variable power factor lag/lead channels.",
-    results: "Successfully built an operational dashboard capable of highlighting high-load cycles, identifying power factor inefficiencies, and streamlining energy management for plant operations.",
-    media: {
-        thumbnail: "./assets/Projects/steel-analytics/01-dataset-overview.png",
-        heroImage: "./assets/Projects/steel-analytics/01-dataset-overview_thumbnail.jpg",
-        videoDemo: "https://drive.google.com/file/d/your-demo-video-link/view?usp=sharing",
-        gallery: [
-            { 
-                src: "./assets/Projects/steel-analytics/01-dataset-overview.png", 
-                title: "Dataset Overview", 
-                caption: "Live KPI metrics (35,040 readings, 0 missing values) with cleaned data preview." 
-            },
-            { 
-                src: "./assets/Projects/steel-analytics/02-eda-explorer.png", 
-                title: "EDA Explorer", 
-                caption: "Custom scatter plot builder showing correlation between energy usage and power factor, color-coded by load type." 
-            },
-            { 
-                src: "./assets/Projects/steel-analytics/03-model-prediction.png", 
-                title: "Live Model Prediction", 
-                caption: "Real-time energy usage and load type prediction with confidence scoring and anomaly detection." 
-            },
-            { 
-                src: "./assets/Projects/steel-analytics/04-cluster-explorer.png", 
-                title: "Cluster Explorer", 
-                caption: "PCA-projected K-Means clustering revealing 3 distinct plant operating states." 
-            },
-            { 
-                src: "./assets/Projects/steel-analytics/05-feature-importance.png", 
-                title: "Feature Importance", 
-                caption: "Ranked Ridge Regression coefficients showing which sensor readings most influence energy consumption." 
-            }
-        ]
-    },
-    links: {
-        github: "https://github.com/andreyas-dev/steel-energy-analytics-dashboard",
-        demo: "https://steel-energy-analytics.streamlit.app",
-        docs: "https://drive.google.com/file/d/10oKqBGG7eiR998I8gKkdy0OEHkMtK1Uu/view?usp=sharing"
-    }
-},
-       {
-    id: "proj-3",
     visible: true,
     featured: true,
     title: "Beam Stabilization Using PID System",
@@ -493,6 +440,59 @@ window.portfolioData = {
         github: "https://github.com/andreyas-dev/Beam_Stabilization_Using_PID_System",
         demo: "https://drive.google.com/file/d/1mnd-A9DBWW1y1y4gcqiUpeN2SLVv3h_0/view?usp=sharing",
         docs: "https://drive.google.com/file/d/1413y5yV5KS8BdyyHJ7VliJW8wuYkJ-oD/view?usp=sharing"
+    }
+},
+       {
+    id: "proj-3",
+    visible: true,
+    featured: true,
+    title: "Industrial Energy Analytics & Monitoring Dashboard",
+    category: "Industrial Data Science & Analytics",
+    shortDescription: "An interactive web dashboard for real-time monitoring and analytics of industrial steel plant energy consumption.",
+    description: "An end-to-end industrial data analytics system designed to process, clean, and visualize complex power and operational metrics from steel manufacturing facilities to optimize energy efficiency and prevent power factor penalties.",
+    problemStatement: "Heavy manufacturing plants generate massive amounts of power operational data but lack accessible, real-time visual tools to detect inefficient energy usage, low power factors, and peak load surges.",
+    engineeringApproach: "Developed an automated data ingestion and cleaning pipeline in Python (Pandas/NumPy) paired with an interactive dashboard UI to render real-time telemetry, power consumption trends, and load profiles.",
+    software: "Built using Python, Pandas for data preprocessing, scikit-learn for regression/classification/clustering models, and Streamlit for dynamic analytics visualization and deployment.",
+    components: ["Steel Plant Dataset (35,040 readings)", "Python 3.x", "Pandas Dataframe Engine", "scikit-learn ML Models", "Interactive Dashboard UI"],
+    tools: ["Python", "Pandas", "NumPy", "Matplotlib", "Seaborn", "scikit-learn", "Streamlit", "Data Analytics"],
+    challenges: "Cleaning raw industrial time-series datasets containing missing sensor readings, high-frequency noise, and aligning multi-variable power factor lag/lead channels.",
+    results: "Successfully built an operational dashboard capable of highlighting high-load cycles, identifying power factor inefficiencies, and streamlining energy management for plant operations.",
+    media: {
+        thumbnail: "./assets/Projects/steel-analytics/01-dataset-overview.png",
+        heroImage: "./assets/Projects/steel-analytics/01-dataset-overview_thumbnail.jpg",
+        videoDemo: "https://drive.google.com/file/d/your-demo-video-link/view?usp=sharing",
+        gallery: [
+            { 
+                src: "./assets/Projects/steel-analytics/01-dataset-overview.png", 
+                title: "Dataset Overview", 
+                caption: "Live KPI metrics (35,040 readings, 0 missing values) with cleaned data preview." 
+            },
+            { 
+                src: "./assets/Projects/steel-analytics/02-eda-explorer.png", 
+                title: "EDA Explorer", 
+                caption: "Custom scatter plot builder showing correlation between energy usage and power factor, color-coded by load type." 
+            },
+            { 
+                src: "./assets/Projects/steel-analytics/03-model-prediction.png", 
+                title: "Live Model Prediction", 
+                caption: "Real-time energy usage and load type prediction with confidence scoring and anomaly detection." 
+            },
+            { 
+                src: "./assets/Projects/steel-analytics/04-cluster-explorer.png", 
+                title: "Cluster Explorer", 
+                caption: "PCA-projected K-Means clustering revealing 3 distinct plant operating states." 
+            },
+            { 
+                src: "./assets/Projects/steel-analytics/05-feature-importance.png", 
+                title: "Feature Importance", 
+                caption: "Ranked Ridge Regression coefficients showing which sensor readings most influence energy consumption." 
+            }
+        ]
+    },
+    links: {
+        github: "https://github.com/andreyas-dev/steel-energy-analytics-dashboard",
+        demo: "https://steel-energy-analytics.streamlit.app",
+        docs: "https://drive.google.com/file/d/10oKqBGG7eiR998I8gKkdy0OEHkMtK1Uu/view?usp=sharing"
     }
 }
 ]
