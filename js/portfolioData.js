@@ -89,7 +89,7 @@ window.portfolioData = {
         email: "eng.andreyas@gmail.com",
         phone: "+92 326 6876694",
         whatsapp: "https://wa.me/923266876694",
-        resumeUrl: "https://drive.google.com/file/d/1xvDwGY0CQW6W--veGhllWcaK9AWb9gdu/view?usp=sharing",
+        resumeUrl: "https://drive.google.com/file/d/1VgcE95FIpv8FwyY1nxNozuZu8MTlOtVw/view?usp=sharing",
         socials: {
             github: "https://github.com/andreyas-dev",
             linkedin: "https://www.linkedin.com/in/eng-andreyas/",
