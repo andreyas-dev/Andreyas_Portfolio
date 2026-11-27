@@ -230,7 +230,7 @@ window.portfolioData = {
     certifications: [
         {
             title: "Computer Science & Robotics - Learn by Doing! Linux to ROS 2 (Udemy)",
-            description: "Gained hands-on experience with ROS 2 (Jazzy), Linux, Docker, RViz, Gazebo, robot navigation, simulation, and robotics software development using C++ and Python.",
+            description: "Gained hands-on experience with ROS 2, Linux, Docker, RViz, Gazebo, robot navigation, simulation, and robotics software development using C++ and Python.",
             link: "https://www.udemy.com/certificate/UC-4bc94ffd-4b08-462b-818b-a3e89226237c/",
             linkLabel: "View Certificate"
         },
