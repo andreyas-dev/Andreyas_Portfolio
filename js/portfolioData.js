@@ -229,6 +229,12 @@ window.portfolioData = {
     credentials: {
     certifications: [
         {
+            title: "Computer Science & Robotics - Learn by Doing! Linux to ROS 2 (Udemy)",
+            description: "Gained hands-on experience with ROS 2 (Jazzy), Linux, Docker, RViz, Gazebo, robot navigation, simulation, and robotics software development using C++ and Python.",
+            link: "https://www.udemy.com/certificate/UC-4bc94ffd-4b08-462b-818b-a3e89226237c/",
+            linkLabel: "View Certificate"
+        },
+        {
             title: "Google IT Automation with Python Professional Certificate (Google • Coursera)",
             description: "Built practical skills in Python programming, automation, Git, and IT system administration.",
             link: "https://www.coursera.org/account/accomplishments/specialization/TIPIEG1EB325",
